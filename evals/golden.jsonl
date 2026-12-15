@@ -1,0 +1,18 @@
+{"id": "refund-annual", "question": "How long do I have to request a refund on an annual plan?", "gold_docs": ["refund-policy"], "must_contain": ["30 days"]}
+{"id": "refund-payout", "question": "How long does it take to receive an approved refund?", "gold_docs": ["refund-policy"], "must_contain": ["5-10 business days"]}
+{"id": "rate-pro", "question": "What is the request limit per minute on the Pro plan?", "gold_docs": ["rate-limits"], "must_contain": ["600"]}
+{"id": "rate-status", "question": "What HTTP status code is returned when I exceed the rate limit?", "gold_docs": ["rate-limits"], "must_contain": ["429"]}
+{"id": "retention-free", "question": "How long are request logs kept on the Free plan?", "gold_docs": ["data-retention"], "must_contain": ["30 days"]}
+{"id": "retention-export", "question": "How do I export my data?", "gold_docs": ["data-retention"], "must_contain": ["/v1/export"]}
+{"id": "sla-enterprise", "question": "What uptime does the Enterprise SLA guarantee?", "gold_docs": ["sla"], "must_contain": ["99.99%"]}
+{"id": "sla-credit", "question": "How much service credit do I get if uptime falls below 99.0%?", "gold_docs": ["sla"], "must_contain": ["25%"]}
+{"id": "security-rest", "question": "Which encryption is used for data at rest?", "gold_docs": ["security"], "must_contain": ["AES-256"]}
+{"id": "security-sso", "question": "Which plans support SAML single sign-on?", "gold_docs": ["security"], "must_contain": ["Enterprise"]}
+{"id": "seats-free", "question": "How many seats does the Free plan include?", "gold_docs": ["getting-started"], "must_contain": ["5 seats"]}
+{"id": "support-critical", "question": "How fast does Enterprise support respond to critical issues?", "gold_docs": ["support"], "must_contain": ["1 hour"]}
+{"id": "auth-401", "question": "What response do I get if my API key is invalid?", "gold_docs": ["authentication"], "must_contain": ["401"]}
+{"id": "webhook-retry", "question": "How many times are failed webhook deliveries retried?", "gold_docs": ["webhooks"], "must_contain": ["8 times"]}
+{"id": "billing-failed", "question": "What happens when a payment fails?", "gold_docs": ["billing"], "must_contain": ["retried three times"]}
+{"id": "unanswerable-ceo", "question": "Who is the CEO of Nimbus Cloud?", "answerable": false}
+{"id": "unanswerable-onprem", "question": "Does Nimbus Cloud offer a self-hosted on-premise edition?", "answerable": false}
+{"id": "unanswerable-price", "question": "What is the price of the Pro plan per month?", "answerable": false}

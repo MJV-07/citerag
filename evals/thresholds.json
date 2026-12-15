@@ -1,0 +1,8 @@
+{
+  "hybrid_recall_at_k": 0.9,
+  "hybrid_mrr": 0.9,
+  "abstain_accuracy": 0.8,
+  "answer_contains": 0.9,
+  "citation_precision": 0.8,
+  "support_rate": 0.95
+}
